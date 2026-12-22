@@ -6,3 +6,4 @@ samples/lecturas/
 *.tsbuildinfo
 next-env.d.ts
 .src.tgz
+samples/
